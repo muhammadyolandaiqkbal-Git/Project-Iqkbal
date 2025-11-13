@@ -70,9 +70,7 @@
         tombol.addEventListener("click", function() {
             
             // 3. Saat tombol diklik, jalankan kode ini:
-            alert("I Love You");
-
-             //4. Setelah tombol <nunton> diklik, buat kode alert("I Love You") menjadi melayang.
+            alert("I Love You").
         
         });
     </script>
