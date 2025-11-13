@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>M.Y.Iqkbal</title>
+
+    <style>
+        /* Mengatur seluruh halaman */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4; /* Latar belakang abu-abu muda */
+            text-align: center; /* Membuat semua teks rata tengah */
+            padding: 40px;
+        }
+
+        /* Mengatur tampilan kotak utama */
+        .container {
+            max-width: 600px;
+            margin: 0 auto; /* Otomatis di tengah */
+            padding: 20px;
+            background-color: #ffffff; /* Latar belakang device */
+            border-radius: 8px; /* Sudut melengkung */
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1); /* Efek bayangan */
+        }
+
+        /* Mengatur tampilan judul */
+        h1 {
+            color: #333;
+        }
+
+        /* Mengatur tampilan paragraf */
+        p {
+            color: #555;
+            font-size: 1.1em;
+        }
+
+        /* Mengatur tampilan tombol */
+        button {
+            background-color: #007bff; /* Warna biru */
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer; /* Mengubah kursor jadi tangan saat diarahkan */
+            font-size: 1em;
+        }
+
+        /* Efek saat kursor diarahkan ke tombol */
+        button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Halo Naju! 👋</h1>
+        <p>Ini adalah halaman web saya. Coba klik tombol di bawah ini.</p>
+        
+        <button id="tombol-sapa">Klik Saya!</button>
+    </div>
+
+    <script>
+        // 1. Ambil/pilih elemen tombol berdasarkan ID-nya
+        var tombol = document.getElementById("tombol-sapa");
+
+        // 2. Tambahkan "pendengar acara" (event listener)
+        //    Ini akan menunggu tombolnya di-klik
+        tombol.addEventListener("click", function() {
+            
+            // 3. Saat tombol diklik, jalankan kode ini:
+            alert("I Love You");
+
+             //4. Setelah tombol <nunton> diklik, buat kode alert("I Love You") menjadi melayang.
+        
+        });
+    </script>
+
+</body>
+</html>
